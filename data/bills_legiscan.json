@@ -1,9 +1,22 @@
 [
  {
   "id": "d599d65b821acf32",
-  "date": "2026-11-18",
+  "date": "2026-12-01",
   "title": "B26-0656: Internet Gaming and Consumer Protection Act of 2026",
   "url": "https://legiscan.com/DC/bill/B26-0656/2025",
+  "source": "DC Legislature",
+  "deadline": null,
+  "tags": [
+   "legiscan"
+  ],
+  "state": "DC",
+  "kind": null
+ },
+ {
+  "id": "1b67ac04c0f25248",
+  "date": "2026-11-16",
+  "title": "B26-0799: HealthCare Facilities Regulation Amendment Act of 2026",
+  "url": "https://legiscan.com/DC/bill/B26-0799/2025",
   "source": "DC Legislature",
   "deadline": null,
   "tags": [
@@ -628,19 +641,6 @@
   "date": "2025-07-16",
   "title": "HB1735: Providing for cannabis; regulating the personal use and possession of cannabis; establishing the Cannabis Control Board; providing for powers and duties of the Cannabis Control Board; establis",
   "url": "https://legiscan.com/PA/bill/HB1735/2025",
-  "source": "PA Legislature",
-  "deadline": null,
-  "tags": [
-   "legiscan"
-  ],
-  "state": "PA",
-  "kind": null
- },
- {
-  "id": "fa906a3679df7030",
-  "date": "2025-04-07",
-  "title": "HB109: Providing for issuance of permits in environmental justice areas.",
-  "url": "https://legiscan.com/PA/bill/HB109/2025",
   "source": "PA Legislature",
   "deadline": null,
   "tags": [
