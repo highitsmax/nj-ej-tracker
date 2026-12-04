@@ -1,5 +1,31 @@
 [
  {
+  "id": "b965ad183287e014",
+  "date": "2026-12-03",
+  "title": "New Bills Could Entrench ‘False Solutions’ to Plastic Pollution",
+  "url": "https://insideclimatenews.org/news/03122026/congress-plastic-bills-promote-greenwashing/",
+  "kind": null,
+  "source": "Inside Climate News",
+  "tags": [
+   "nj-local:Pollution"
+  ],
+  "state": "US",
+  "pitch": true
+ },
+ {
+  "id": "fe5847a2660e1af7",
+  "date": "2026-12-03",
+  "title": "A $485 Million Gas Deal Could Lock Utah Into Fossil Fuels for Decades",
+  "url": "https://insideclimatenews.org/news/03122026/utah-natural-gas-deal-extends-fossil-fuel-use/",
+  "kind": null,
+  "source": "Inside Climate News",
+  "tags": [
+   "nj-local:emissions"
+  ],
+  "state": "US",
+  "pitch": true
+ },
+ {
   "id": "5345826d7822ba8f",
   "date": "2026-12-03",
   "title": "Iowa Detonation Produced No Offsite Lead Contamination, Independent Researchers Say",
@@ -13,28 +39,15 @@
   "pitch": true
  },
  {
-  "id": "8602a841275c0dab",
-  "date": "2026-12-02",
-  "title": "EPA Finalizes Controversial Guidance on PFAS in Farm Fertilizer",
-  "url": "https://civileats.com/2026/12/02/epa-finalizes-controversial-guidance-on-pfas-in-farm-fertilizer/",
+  "id": "e156c3fbb7285272",
+  "date": "2026-12-03",
+  "title": "Heavy metal pollution persists in western Colorado’s high country",
+  "url": "https://www.hcn.org/articles/heavy-metal-pollution-persists-in-western-colorados-high-country/",
   "kind": null,
-  "source": "Civil Eats",
+  "source": "High Country News",
   "tags": [
-   "nj-local:PFAS"
-  ],
-  "state": "US",
-  "pitch": true
- },
- {
-  "id": "6b33f7a0cf00affa",
-  "date": "2026-12-01",
-  "title": "EPA Won’t Tell North Carolina What It Knows About a Chemical Polluting Drinking Water in the State",
-  "url": "https://insideclimatenews.org/news/01122026/epa-north-carolina-drinking-water-pollution-forever-chemicals/",
-  "kind": null,
-  "source": "Inside Climate News",
-  "tags": [
-   "nj-local:toxic",
-   "nj-local:PFAS"
+   "nj-local:pollution",
+   "nj-local:pollution"
   ],
   "state": "US",
   "pitch": true
@@ -48,46 +61,6 @@
   "source": "Grist",
   "tags": [
    "nj-local:contamination"
-  ],
-  "state": "US",
-  "pitch": true
- },
- {
-  "id": "1999f0722b75b5e1",
-  "date": "2026-11-24",
-  "title": "USDA: 350 Midwest Farms Face Lead Fallout from Impending Toxic Explosion",
-  "url": "https://civileats.com/2026/11/24/usda-350-midwest-farms-face-lead-fallout-from-impending-toxic-explosion/",
-  "kind": null,
-  "source": "Civil Eats",
-  "tags": [
-   "nj-local:Toxic"
-  ],
-  "state": "US",
-  "pitch": true
- },
- {
-  "id": "aa20f2ee6fb2c1e3",
-  "date": "2026-11-23",
-  "title": "Farm and Environmental Advocates Fight Congressional Permitting Bill",
-  "url": "https://civileats.com/2026/11/23/farm-and-environmental-advocates-fight-congressional-permitting-bill/",
-  "kind": null,
-  "source": "Civil Eats",
-  "tags": [
-   "nj-local:PFAS",
-   "nj-local:contamination"
-  ],
-  "state": "US",
-  "pitch": true
- },
- {
-  "id": "d18a4c9268e1662d",
-  "date": "2026-11-16",
-  "title": "In Cape Cod’s Depleted Estuaries, Shellfish Help Reverse Pollution",
-  "url": "https://civileats.com/2026/11/16/in-cape-cods-depleted-estuaries-shellfish-join-efforts-to-reverse-pollution/",
-  "kind": null,
-  "source": "Civil Eats",
-  "tags": [
-   "nj-local:Pollution"
   ],
   "state": "US",
   "pitch": true
