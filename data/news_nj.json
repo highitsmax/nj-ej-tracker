@@ -286,19 +286,6 @@
   "state": "NJ"
  },
  {
-  "id": "a638b370872a14b2",
-  "date": "2026-08-12",
-  "title": "New Jersey to test soil beyond landfill in ‘cancer cluster’ town",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlFXY1ppZEpDYl9HcExXU29GQUhpYW5zYXpIOUlDdjJGcF9EOXI5YVNfWU1sX1RyejA0MnIyQzlzdVU5Y2lCMkdGYWlLdzZ0UkZrZ2JhMWFkRTE3U2tJbVJpSUlaRE5VZ2ZvLTJ6cnNuOHhRUEpkMEdfSnFqTUU2VF9MZUtURW54bkw2c2Rla1djYVpCb0pOSkhCOTdYUVlXUWFV0gGoAUFVX3lxTFA3MWRaWWdkckxtMlVTbXZtUzFNb3lGS21FWGg5QUpRUWFtQjdtMG9JdTFvN3k0dHhhNHB1dTljNURRZ3pacGk5cldyOTFva01KRmxWelFnT3pCNEg4eUZRRS1vdUhWSU5YSHd3a25faEhtQ2NMNy14NnY0TmFRazU1NG8zQzFKUnpmOWlYR2tVS2hKTWl1bGR1ZmlmVWJlTDNUaG9VajBSag?oc=5",
-  "kind": null,
-  "source": "NewsNation",
-  "tags": [
-   "nj:landfill",
-   "nj:landfill"
-  ],
-  "state": "NJ"
- },
- {
   "id": "e2c01dad91238ef0",
   "date": "2026-08-06",
   "title": "Is NJDEP fulfilling its mandate to protect New Jersey? No. | Opinion",
@@ -622,6 +609,18 @@
   "tags": [
    "nj:pollution",
    "nj:pollution"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "c7990add47e88aff",
+  "date": "2026-02-26",
+  "title": "National Afterschool Association Honors Deidre Johnson, ICC’s Director of Youth Services, as 2026 Next Generation Of Afterschool Leaders",
+  "url": "https://ironboundcc.org/djohnsonnextgen/",
+  "kind": null,
+  "source": "Ironbound Community Corporation",
+  "tags": [
+   "allied"
   ],
   "state": "NJ"
  }
