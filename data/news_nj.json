@@ -350,18 +350,6 @@
   "state": "NJ"
  },
  {
-  "id": "5fa16fb78bb1ed73",
-  "date": "2026-07-14",
-  "title": "NJ Supreme Court To Review Environmental Justice Rules",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZTZvdENZMVNHNVo2RjlIdE9SNGx0eVJhOU1iMUNLQmFPa0pUSkR3Nmw5WXNDWEpEeDV0YVI3UkNTYWJHUmYxcGlvNnB4QnI2cWRNemFoY1BjUWpLUWpzZUVpRzl4MExqMmMyaU5aNTFObmN1eTdacGRqVUdFX3hBTnNLQnJWRzdnTUdYMmxRdWh2aXVpLUEtV1hn0gFWQVVfeXFMT0d1YWdaRzFIWWo1Q3pYMjFrRmZSTlFCOTZzSEdPQks5a0R0RERJYUhiNW5RQ25yM0IyLWJlbDd4SFdnV3k3NVNtQzY5ZVg5VjZTWVFCcXc?oc=5",
-  "kind": null,
-  "source": "Law360",
-  "tags": [
-   "environmental justice"
-  ],
-  "state": "NJ"
- },
- {
   "id": "6ad1831c344fb4ec",
   "date": "2026-06-29",
   "title": "ICC Sends Letter to the Federal Government on the Cleanup of the Passaic River",
@@ -619,6 +607,18 @@
   "url": "https://ironboundcc.org/djohnsonnextgen/",
   "kind": null,
   "source": "Ironbound Community Corporation",
+  "tags": [
+   "allied"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "379dd6fd6fef0779",
+  "date": "2026-02-10",
+  "title": "NJEJA Technical Primer on Large Scale Data Center Risks",
+  "url": "https://njeja.org/njeja-technical-primer-on-large-scale-data-center-risks/",
+  "kind": null,
+  "source": "NJEJA",
   "tags": [
    "allied"
   ],
