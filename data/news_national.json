@@ -26,19 +26,6 @@
   "pitch": true
  },
  {
-  "id": "fe5847a2660e1af7",
-  "date": "2026-12-03",
-  "title": "A $485 Million Gas Deal Could Lock Utah Into Fossil Fuels for Decades",
-  "url": "https://insideclimatenews.org/news/03122026/utah-natural-gas-deal-extends-fossil-fuel-use/",
-  "kind": null,
-  "source": "Inside Climate News",
-  "tags": [
-   "nj-local:emissions"
-  ],
-  "state": "US",
-  "pitch": true
- },
- {
   "id": "e156c3fbb7285272",
   "date": "2026-12-03",
   "title": "Heavy metal pollution persists in western Colorado’s high country",
@@ -61,19 +48,6 @@
   "source": "Civil Eats",
   "tags": [
    "nj-local:PFAS"
-  ],
-  "state": "US",
-  "pitch": true
- },
- {
-  "id": "5aa6dcb993fd9e7a",
-  "date": "2026-11-24",
-  "title": "What to know about the Army’s lead detonation in Iowa",
-  "url": "https://grist.org/grist-news/what-to-know-about-the-armys-plan-to-detonate-5-tons-of-lead-in-iowa/",
-  "kind": null,
-  "source": "Grist",
-  "tags": [
-   "nj-local:contamination"
   ],
   "state": "US",
   "pitch": true
