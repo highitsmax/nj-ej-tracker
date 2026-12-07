@@ -73,19 +73,6 @@
   "state": "NJ"
  },
  {
-  "id": "738c35fa8a97bdf3",
-  "date": "2026-10-31",
-  "title": "NJDEP expands faster permitting for environmental restoration projects, cuts application backlogs",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeFZveGEtWjVIVDN2Ry1KckIyelMzdmdTVkRmdTI2bjZkM042QlprWEwwX01YZVQwMnlZZm1peDNQcTl2TnNuNUhoNGRJRVdIUGJicngwcUNyUy1HdFBMVmthckFESFViRDZXZXlsY3A5OXZVU1JmWmVVY05ueXlGWHdQT0ZxZU05b29jMGZqUGk0TnI3Vk9GUG9WMGs5SDhqZHNUTUgtdnlvSlQyX3pibGlWUDVWcTc5RHhn?oc=5",
-  "kind": null,
-  "source": "WRNJ Radio",
-  "tags": [
-   "nj:NJDEP",
-   "nj:NJDEP"
-  ],
-  "state": "NJ"
- },
- {
   "id": "5c63c20b2d5bb110",
   "date": "2026-10-14",
   "title": "Crossing Ironbound Borders: A Journey of Environmental Justice",
@@ -621,6 +608,19 @@
   "source": "NJEJA",
   "tags": [
    "allied"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "ce0668bb7bdb0696",
+  "date": "2026-02-10",
+  "title": "NJDEP-Barnegat Bay",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrNTRKRHlzLWNTcVNqU1Vtd2FSMUZyd29GQnl1eUdrZ3IxZU9HejdVSDJpQVN3V3lFRzZ5UTJBZ1I1dFBNdjlDYXdDQTNNMTEzU0owU21EVmJPUnZnOGc?oc=5",
+  "kind": null,
+  "source": "NJ.gov",
+  "tags": [
+   "nj:NJDEP",
+   "nj:NJDEP"
   ],
   "state": "NJ"
  }
