@@ -12,6 +12,19 @@
   "state": "NJ"
  },
  {
+  "id": "dc017a6b4369eeda",
+  "date": "2026-12-07",
+  "title": "AI data center class action alleges noise, pollution affect New Jersey residents",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ0pUc3lpSzNjOFdwMUVFSkRaMjUzOEJoMXNwbnFIY1JrSW03cWlKcUpwUzZVQTF4X24tUTRxVmkzbm9kVk1kTU9aR2FRR2JmQ09YU0ZSVmxyQ2I2N0Zob09KSWxMdWdtZXF0THFvQ0xvcHh3a0tveGdWV3V6OTQ2NlYtX1dsVW56aEFOQXBDNUxNd3NmWHVnbjJha2pYSkh4NUE2TlFab1JnRjFwcVRiM3VJLUN6ZUJGT3RQRW9GRW1mLVFyOHBVdWZTTDVaeEE?oc=5",
+  "kind": null,
+  "source": "Claim Depot",
+  "tags": [
+   "nj:pollution",
+   "nj:pollution"
+  ],
+  "state": "NJ"
+ },
+ {
   "id": "840745e55788c672",
   "date": "2026-12-04",
   "title": "10,000 New Jersey Residents Sue Microsoft over Data Center Noise Pollution",
@@ -399,19 +412,6 @@
   "state": "NJ"
  },
  {
-  "id": "267e1cbb60df9321",
-  "date": "2026-06-04",
-  "title": "Faith leaders across New Jersey urge lawmakers to pass \"Polluters Pay\" Climate Superfund Act",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWkI5dXl0UjlySUFEdmFtVzFERG91OVBJbjlyVUVIYjBvaXEzanFoY21sZWlkeGxWVHcwb01YUVVYRVNVMzJVSEsxMUx4Ty1pQXYyenQtU1NSM3Vna1dRcGVFTFVYcnNjd1E3LVowXzU4OUtTc01sNnMxTnQzM0RpbmJLZDdQWWVLSjhfQ2lLRVktWWxpeXJhd0ZDajlMQW9VaVlhZkJhYjVCc054a1gwVElCQ2dfc0g3VlVTYW4wWlJlQXppQ1hyRzRuVQ?oc=5",
-  "kind": null,
-  "source": "The Jersey Vindicator",
-  "tags": [
-   "nj:Superfund",
-   "nj:Superfund"
-  ],
-  "state": "NJ"
- },
- {
   "id": "2335837b8c972713",
   "date": "2026-06-01",
   "title": "NJEJA Set of Comments on BPU Modernization",
@@ -562,19 +562,6 @@
   "state": "NJ"
  },
  {
-  "id": "b3f0c932771cd9f7",
-  "date": "2026-03-23",
-  "title": "Stop the Soot | Model Year 2027 and Later Heavy-Duty New Engine and Vehicle Standards and Requirements, and Diesel Vehicle Inspection Tests and Procedures",
-  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZEd2dl9Pa1lNTkdZQVZqNGpoNXB0Ti0xbUxHWk5EOXl1QU5NY2RtZ29YekxCa3BQeWotZE9OWnVWb25SLW1sbXpGLU4tb2xibTUyZnhZd0hCSWxmNVpidzBnVVFVaWg0MDRiWWRKQ0ZFdDBabDNoQ25CajdyVnlMV21wM3RKMEJNTG9McXFiaTVhcGJDN2d5UllGRnVfUlduX2h3N19rX0JsbVVqd0dmQzZ6TUt2d3RiamJMUHQ3blgzVDBwVlFoM1pPSHBTVmxDQU1YZndGX2NvVFowVWU5dnRybXFnWHRMQ21hSUlyeGJnNmRtazNrSzBNRG9sQQ?oc=5",
-  "kind": null,
-  "source": "New Jersey Department of Environmental Protection (.gov)",
-  "tags": [
-   "nj:Diesel",
-   "nj:Diesel"
-  ],
-  "state": "NJ"
- },
- {
   "id": "7ca4e16a082f1e45",
   "date": "2026-03-18",
   "title": "The Fight Over New Jersey’s Tough Environmental Justice Law Is Now in the Courts",
@@ -620,6 +607,19 @@
   "source": "NJEJA",
   "tags": [
    "allied"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "ce0668bb7bdb0696",
+  "date": "2026-02-10",
+  "title": "NJDEP-Barnegat Bay",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrNTRKRHlzLWNTcVNqU1Vtd2FSMUZyd29GQnl1eUdrZ3IxZU9HejdVSDJpQVN3V3lFRzZ5UTJBZ1I1dFBNdjlDYXdDQTNNMTEzU0owU21EVmJPUnZnOGc?oc=5",
+  "kind": null,
+  "source": "NJ.gov",
+  "tags": [
+   "nj:NJDEP",
+   "nj:NJDEP"
   ],
   "state": "NJ"
  }
