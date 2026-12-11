@@ -13,6 +13,19 @@
   "pitch": true
  },
  {
+  "id": "908c049aa6b222a6",
+  "date": "2026-12-09",
+  "title": "EPA to Remove Records on Pesticides and Farm Pollution from Website",
+  "url": "https://civileats.com/2026/12/09/epa-to-remove-records-on-pesticides-and-farm-pollution-from-website/",
+  "kind": null,
+  "source": "Civil Eats",
+  "tags": [
+   "nj-local:Pollution"
+  ],
+  "state": "US",
+  "pitch": true
+ },
+ {
   "id": "e156c3fbb7285272",
   "date": "2026-12-03",
   "title": "Heavy metal pollution persists in western Colorado’s high country",
@@ -22,6 +35,32 @@
   "tags": [
    "nj-local:pollution",
    "nj-local:pollution"
+  ],
+  "state": "US",
+  "pitch": true
+ },
+ {
+  "id": "8602a841275c0dab",
+  "date": "2026-12-02",
+  "title": "EPA Finalizes Controversial Guidance on PFAS in Farm Fertilizer",
+  "url": "https://civileats.com/2026/12/02/epa-finalizes-controversial-guidance-on-pfas-in-farm-fertilizer/",
+  "kind": null,
+  "source": "Civil Eats",
+  "tags": [
+   "nj-local:PFAS"
+  ],
+  "state": "US",
+  "pitch": true
+ },
+ {
+  "id": "1999f0722b75b5e1",
+  "date": "2026-11-24",
+  "title": "USDA: 350 Midwest Farms Face Lead Fallout from Impending Toxic Explosion",
+  "url": "https://civileats.com/2026/11/24/usda-350-midwest-farms-face-lead-fallout-from-impending-toxic-explosion/",
+  "kind": null,
+  "source": "Civil Eats",
+  "tags": [
+   "nj-local:Toxic"
   ],
   "state": "US",
   "pitch": true

@@ -1,17 +1,5 @@
 [
  {
-  "id": "c5f0c09e33737cf3",
-  "date": "2026-12-07",
-  "title": "Gambling with Flood Protection and Public Safety – Jennifer Coffey, ANJEC Executive Director",
-  "url": "https://njeja.org/floodprotection-realrules-anjec/",
-  "kind": null,
-  "source": "NJEJA",
-  "tags": [
-   "allied"
-  ],
-  "state": "NJ"
- },
- {
   "id": "dc017a6b4369eeda",
   "date": "2026-12-07",
   "title": "AI data center class action alleges noise, pollution affect New Jersey residents",
@@ -43,7 +31,7 @@
   "title": "10,000 New Jersey Residents Sue Microsoft over Data Center Noise Pollution",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVQxNVpoSFZGeFhGMGZKWkJucmd6a0prVW1YeUF4VWJRc3hXaWMzZUVna1RmcE1EdklzbnphU0FoS3UwT0RPUmtWOEpLa2drNGJ5Y0gxVTJQLVFNdEVNNVZ1eXlTU2R6ekJlY01pWDB4RjJxODVLcGpiRFVnaWtxODhFOHg5cEpYTm40RmVlYTFjY0s4TXQyVUhONzBQTnh4V2s1ZXoxejFQNzZXaE1KUjMwai1fdTg?oc=5",
   "kind": null,
-  "source": "Breitbart News",
+  "source": "Breitbart",
   "tags": [
    "nj:Pollution",
    "nj:Pollution"
@@ -63,18 +51,6 @@
   "state": "NJ"
  },
  {
-  "id": "f10fde2a3c3a8fb0",
-  "date": "2026-11-30",
-  "title": "NJEJA and 27 New Jersey Organizations Call on House Reps to Oppose BAAJA",
-  "url": "https://njeja.org/njeja-letter-house-reps-oppose-baaja/",
-  "kind": null,
-  "source": "NJEJA",
-  "tags": [
-   "allied"
-  ],
-  "state": "NJ"
- },
- {
   "id": "54c293d0655a0581",
   "date": "2026-11-18",
   "title": "BAAJA is the first Step Toward Environmental Justice",
@@ -83,18 +59,6 @@
   "source": "Insider NJ",
   "tags": [
    "environmental justice"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "ea9617bb00c31d03",
-  "date": "2026-11-13",
-  "title": "New Polling: 67% of New Jersey Residents Support a Two-Year Data Center Moratorium",
-  "url": "https://njeja.org/new-polling-two-year-data-center-moratorium/",
-  "kind": null,
-  "source": "NJEJA",
-  "tags": [
-   "allied"
   ],
   "state": "NJ"
  },
@@ -155,18 +119,6 @@
   "url": "https://ironboundcc.org/nodatacenters/",
   "kind": null,
   "source": "Ironbound Community Corporation",
-  "tags": [
-   "allied"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "0b42e7ff50fdec1e",
-  "date": "2026-09-24",
-  "title": "NJEJA and Sustain SJ Press Statement on DataOne $1M Fine",
-  "url": "https://njeja.org/njeja-ssj-statement_dataone/",
-  "kind": null,
-  "source": "NJEJA",
   "tags": [
    "allied"
   ],
@@ -271,18 +223,6 @@
   "tags": [
    "nj:NJDEP",
    "nj:NJDEP"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "764c02a76dc2e357",
-  "date": "2026-08-19",
-  "title": "NJEJA Comments on BPU Virtual Power Plant Energy Program Design",
-  "url": "https://njeja.org/njeja-vpp-program-design-comments-bpu/",
-  "kind": null,
-  "source": "NJEJA",
-  "tags": [
-   "allied"
   ],
   "state": "NJ"
  },
@@ -438,36 +378,12 @@
   "state": "NJ"
  },
  {
-  "id": "2335837b8c972713",
-  "date": "2026-06-01",
-  "title": "NJEJA Set of Comments on BPU Modernization",
-  "url": "https://njeja.org/njeja-set-of-comments-on-bpu-modernization/",
-  "kind": null,
-  "source": "NJEJA",
-  "tags": [
-   "allied"
-  ],
-  "state": "NJ"
- },
- {
   "id": "92bc03c68ac1ccf8",
   "date": "2026-05-30",
   "title": "When Our Community Is Harmed, We Will Not Be Silent: ICC Calls for Accountability at Delaney Hall",
   "url": "https://ironboundcc.org/iceaccountability/",
   "kind": null,
   "source": "Ironbound Community Corporation",
-  "tags": [
-   "allied"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "a04f324d1e782160",
-  "date": "2026-05-21",
-  "title": "Policy In Action: NJEJA Supports Jersey City Residents in Fighting Cumulative Impacts",
-  "url": "https://njeja.org/policy-in-action-njeja-supports-jersey-city-residents-in-fighting-cumulative-impacts/",
-  "kind": null,
-  "source": "NJEJA",
   "tags": [
    "allied"
   ],
@@ -538,30 +454,6 @@
   "town": "Camden"
  },
  {
-  "id": "44354e4ddfa8e4a5",
-  "date": "2026-04-16",
-  "title": "Plastics Impact on the Body – Infographic",
-  "url": "https://njeja.org/plastics-impact-on-the-body-infographic/",
-  "kind": null,
-  "source": "NJEJA",
-  "tags": [
-   "allied"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "09c94e5971497284",
-  "date": "2026-04-16",
-  "title": "Lifecycle of Plastics – Infographic",
-  "url": "https://njeja.org/lifecycle-of-plastics-infographic/",
-  "kind": null,
-  "source": "NJEJA",
-  "tags": [
-   "allied"
-  ],
-  "state": "NJ"
- },
- {
   "id": "47720893a83bf72c",
   "date": "2026-04-14",
   "title": "Rebuild by Design Projects and Stormwater Infrastructure Toolkit",
@@ -624,5 +516,105 @@
    "nj:pollution"
   ],
   "state": "NJ"
+ },
+ {
+  "id": "c7990add47e88aff",
+  "date": "2026-02-26",
+  "title": "National Afterschool Association Honors Deidre Johnson, ICC’s Director of Youth Services, as 2026 Next Generation Of Afterschool Leaders",
+  "url": "https://ironboundcc.org/djohnsonnextgen/",
+  "kind": null,
+  "source": "Ironbound Community Corporation",
+  "tags": [
+   "allied"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "ce0668bb7bdb0696",
+  "date": "2026-02-10",
+  "title": "NJDEP-Barnegat Bay",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrNTRKRHlzLWNTcVNqU1Vtd2FSMUZyd29GQnl1eUdrZ3IxZU9HejdVSDJpQVN3V3lFRzZ5UTJBZ1I1dFBNdjlDYXdDQTNNMTEzU0owU21EVmJPUnZnOGc?oc=5",
+  "kind": null,
+  "source": "NJ.gov",
+  "tags": [
+   "nj:NJDEP",
+   "nj:NJDEP"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "eddab238fe363660",
+  "date": "2026-01-19",
+  "title": "SHAWN LATOURETTE’S OUT, ED POTOSNAK IS IN AT NJDEP",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbk00Z1gzOUFUb0RtV014LVBQcTZMU0NTck45QzdSYmtDU00wR3NyV0w5UVlSWFFXWGMtaVliVHljR1hacFFxMXVPbGFNc3NUYzR3MFRfVVVjZG1scDZNc1dLNmhWUGNnVTVmSWlsTFhBZWxiRDRxVjZnOTZCbE9LblltOTg?oc=5",
+  "kind": null,
+  "source": "www.thefisherman.com",
+  "tags": [
+   "nj:NJDEP",
+   "nj:NJDEP"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "ac09f54d2ecaa85b",
+  "date": "2026-01-17",
+  "title": "Camden Incinerator Permit Renewal Process Underscores Limits of Regulation, Lack of Alternatives, Community Health Concerns",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZy1MY0xJVmtTeFJaY3JxYWY3ek5HNUdjaEdiMzh4WnRMQkllNDR0VmhDa1A1MGdzMjRqODduV3lMMUZXWUVyV1c0ajgxdzRjdG5OMDNpQlBsdWxWMk9XWmFNOUtNTWxDQWhmZHB2aEdfQnI0TDY0cERDMG9NMGdkU2tUVVdTcG5WdEltYXVKZzlBTlNYVDhTQUlDR0M1SmJweE1LSGNkMXNxVzhNLVFCa1BOaTBxVS1PTFFPcDNXSVl1b0RFSno4eS1wbW5CV0VHc2FhZjNoWVd2Z3Ri?oc=5",
+  "kind": null,
+  "source": "NJ PEN",
+  "tags": [
+   "nj:Incinerator",
+   "nj:Incinerator"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "f02be5dffc355bd9",
+  "date": "2026-01-07",
+  "title": "New Jersey court upholds key environmental justice law",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNenUwVWVsbVlDaHJGU2NPa0lkRlZwVGhiYmRuN2piYU1pV29ITm82TG5aSGhnamFFajdiMHFBLUVMTk1pSGhtWDZXcE1oUXVobXhzM3hscVdhcjgzUUFWRWU1ZmJvaE5QSmxSS3pfdkEzWEJFMDFoVl9aRVlKdHhobFdlM0R4b3RYVjExcVE3ZXllMzItV09GUkNUZ2U?oc=5",
+  "kind": null,
+  "source": "Waste Dive",
+  "tags": [
+   "environmental justice"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "f0ce15da3aa53e5c",
+  "date": "2026-01-06",
+  "title": "NJ Spotlight News | Court upholds NJ's landmark environmental justice rules | Season 2026",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHZ1ellKZEM3VXBWTmFyLUtiUXhMTnJqc0ZMaDhEdWdyNnBRUER1QzVyYUNuVml4SU5NMWh0SnM4emFGV0FUWmpqb2VVVVFnajNydGY5Z0xUZ29FVGoyQU5VSElWYnVNa0FjZExSb1lNek5IVDdJaFBhdTJQWGo5anVlYlJWSDdFcFpORmRXZGc2ZUp6VFZuSU9LWkVZNVVRTmxCSnhHb18wU0ZCQ1ltLWlxVDA?oc=5",
+  "kind": null,
+  "source": "PBS",
+  "tags": [
+   "environmental justice"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "616e5ba282dcfab3",
+  "date": "2026-01-05",
+  "title": "Victory: NJ Appellate Court Affirms Legality of Environmental Justice Law",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkNsajlMOTFwbDBuLTBPMWFtbGkzck9IdzRsS3YyMWQ4dzhfUWZUYmtmakFyRFQtclhCeTRlejY5RTFVUnRPa2tUbncxU19WNzFpRTJOVVhSajIteUd2T05nYl95MW5YcjdsWVBlNFh3V1hjeUxjc3pLR2FNZmd3ZmNIUHY5QXVIbG1PSEw4OW54M2RUQ0lDcG9Mc0xrTWVrUG05WFRNX1E4a0F2?oc=5",
+  "kind": null,
+  "source": "Earthjustice",
+  "tags": [
+   "environmental justice"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "fc9acdfe643ba9d0",
+  "date": "2025-12-17",
+  "title": "Newark plans to ban fossil fuel plants in fight for environmental justice",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGhVdndERXk0bGlONUY5eWJ1dHFqQXlDanBTcGVCTXc1VldnRDhKbTFXcERCLUNlY1pSMWN0MnB1LVlmaEJlSEZZVzV1Zkcya0p6S0lNZDd0emktUnJxWm40N0hWTDNXZnRWSmNOcFh0ZEhSZWozZHdIRmtnWm9DeHIwVzgtWE9IdDNqSWgzZGVWREMtNFVZczV2azg5a05jRE5GeEVQR0UxTzZBNmtUZA?oc=5",
+  "kind": null,
+  "source": "NJ.com",
+  "tags": [
+   "environmental justice"
+  ],
+  "state": "NJ",
+  "town": "Newark/Ironbound"
  }
 ]
