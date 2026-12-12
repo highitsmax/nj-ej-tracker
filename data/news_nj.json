@@ -162,6 +162,19 @@
   "state": "NJ"
  },
  {
+  "id": "5fc1b0ad9716cefb",
+  "date": "2026-09-18",
+  "title": "Sentinel Data Center on Rt1 - NJDEP Air Permit does not reflect full Potential to Emit (PTE)",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQM2xTUGJMNEZuQkFZZTZxQV9JTlhLQUFwSmk3OGN5NC1QeFFzWjEtVjEyYURRNGM2dWRYZVBhV2lQTTVEalV1ZkRxZnFXNFdPVFFFQkZla2gtWFpLUDhhOTlCTkhKYmpBVE1RbS1FN1JoMkt3N3lXNFdLTEJVcmg5LWM3WjdGeUtFY2REcVd2SkJYWXpTYzdNd0F3ZV9YMmNmT3dxU1VrQkticUt1MWpYVTBVdUdkN19qU1d3VmI5U0NiY2ZXWGZYeEVqYmpmN1Z6Y0daTzNDVWI2S25GZlhQQ0t1UXQ4aFhfMi1uZGN6QQ?oc=5",
+  "kind": null,
+  "source": "TAPinto",
+  "tags": [
+   "nj:NJDEP",
+   "nj:NJDEP"
+  ],
+  "state": "NJ"
+ },
+ {
   "id": "0ed1dcc93dc5979e",
   "date": "2026-09-06",
   "title": "More than 1,100 sign petition opposing warehouse in residential neighborhood of N.J. town",
@@ -235,6 +248,19 @@
   "source": "Ironbound Community Corporation",
   "tags": [
    "allied"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "a638b370872a14b2",
+  "date": "2026-08-12",
+  "title": "New Jersey to test soil beyond landfill in ‘cancer cluster’ town",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlFXY1ppZEpDYl9HcExXU29GQUhpYW5zYXpIOUlDdjJGcF9EOXI5YVNfWU1sX1RyejA0MnIyQzlzdVU5Y2lCMkdGYWlLdzZ0UkZrZ2JhMWFkRTE3U2tJbVJpSUlaRE5VZ2ZvLTJ6cnNuOHhRUEpkMEdfSnFqTUU2VF9MZUtURW54bkw2c2Rla1djYVpCb0pOSkhCOTdYUVlXUWFV0gGoAUFVX3lxTFA3MWRaWWdkckxtMlVTbXZtUzFNb3lGS21FWGg5QUpRUWFtQjdtMG9JdTFvN3k0dHhhNHB1dTljNURRZ3pacGk5cldyOTFva01KRmxWelFnT3pCNEg4eUZRRS1vdUhWSU5YSHd3a25faEhtQ2NMNy14NnY0TmFRazU1NG8zQzFKUnpmOWlYR2tVS2hKTWl1bGR1ZmlmVWJlTDNUaG9VajBSag?oc=5",
+  "kind": null,
+  "source": "NewsNation",
+  "tags": [
+   "nj:landfill",
+   "nj:landfill"
   ],
   "state": "NJ"
  },
@@ -603,18 +629,5 @@
    "environmental justice"
   ],
   "state": "NJ"
- },
- {
-  "id": "fc9acdfe643ba9d0",
-  "date": "2025-12-17",
-  "title": "Newark plans to ban fossil fuel plants in fight for environmental justice",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGhVdndERXk0bGlONUY5eWJ1dHFqQXlDanBTcGVCTXc1VldnRDhKbTFXcERCLUNlY1pSMWN0MnB1LVlmaEJlSEZZVzV1Zkcya0p6S0lNZDd0emktUnJxWm40N0hWTDNXZnRWSmNOcFh0ZEhSZWozZHdIRmtnWm9DeHIwVzgtWE9IdDNqSWgzZGVWREMtNFVZczV2azg5a05jRE5GeEVQR0UxTzZBNmtUZA?oc=5",
-  "kind": null,
-  "source": "NJ.com",
-  "tags": [
-   "environmental justice"
-  ],
-  "state": "NJ",
-  "town": "Newark/Ironbound"
  }
 ]
