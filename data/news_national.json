@@ -1,5 +1,18 @@
 [
  {
+  "id": "eecd1974371b798a",
+  "date": "2026-12-11",
+  "title": "The 4 big questions that will determine BAAJA’s climate impact",
+  "url": "https://grist.org/energy/permitting-reform-trump-baaja-wind-solar-transmission-climate/",
+  "kind": null,
+  "source": "Grist",
+  "tags": [
+   "nj-local:emissions"
+  ],
+  "state": "US",
+  "pitch": true
+ },
+ {
   "id": "5cd3a8cca7110fa7",
   "date": "2026-12-10",
   "title": "This Law Could Make It Harder for Black Communities to Fight Environmental Racism",
@@ -48,19 +61,6 @@
   "source": "Civil Eats",
   "tags": [
    "nj-local:PFAS"
-  ],
-  "state": "US",
-  "pitch": true
- },
- {
-  "id": "1999f0722b75b5e1",
-  "date": "2026-11-24",
-  "title": "USDA: 350 Midwest Farms Face Lead Fallout from Impending Toxic Explosion",
-  "url": "https://civileats.com/2026/11/24/usda-350-midwest-farms-face-lead-fallout-from-impending-toxic-explosion/",
-  "kind": null,
-  "source": "Civil Eats",
-  "tags": [
-   "nj-local:Toxic"
   ],
   "state": "US",
   "pitch": true
