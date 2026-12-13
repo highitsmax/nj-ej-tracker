@@ -1,5 +1,18 @@
 [
  {
+  "id": "290265990d85279f",
+  "date": "2026-12-08",
+  "title": "10,000 New Jersey Residents Sue Microsoft Over Data Center Noise Pollution",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRUo3am1GTFhXUGpNX0tBN0tNMkxpWXBOdW84di1vWFlxMmJJQmM1eEptVzEtQ09GT0pobjlYdUV3UkRTZFNTQUQ5NG5ESnYxRTJ0U2JaVlJqel9kWWY1S1Fwc3FTd0Z1T0p6SmxEUHJ5QURNOFVscVYtX2NTTnhqcTNldUVWLUlUN1RiQmRodmlhRG5YWmpIR0JIdlVPWjNGOTFuajdDMzE5aklwTzV5RUxR?oc=5",
+  "kind": null,
+  "source": "Science, Public Health Policy and the Law",
+  "tags": [
+   "nj:Pollution",
+   "nj:Pollution"
+  ],
+  "state": "NJ"
+ },
+ {
   "id": "dc017a6b4369eeda",
   "date": "2026-12-07",
   "title": "AI data center class action alleges noise, pollution affect New Jersey residents",
@@ -9,19 +22,6 @@
   "tags": [
    "nj:pollution",
    "nj:pollution"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "290265990d85279f",
-  "date": "2026-12-07",
-  "title": "10,000 New Jersey Residents Sue Microsoft Over Data Center Noise Pollution",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRUo3am1GTFhXUGpNX0tBN0tNMkxpWXBOdW84di1vWFlxMmJJQmM1eEptVzEtQ09GT0pobjlYdUV3UkRTZFNTQUQ5NG5ESnYxRTJ0U2JaVlJqel9kWWY1S1Fwc3FTd0Z1T0p6SmxEUHJ5QURNOFVscVYtX2NTTnhqcTNldUVWLUlUN1RiQmRodmlhRG5YWmpIR0JIdlVPWjNGOTFuajdDMzE5aklwTzV5RUxR?oc=5",
-  "kind": null,
-  "source": "Science, Public Health Policy and the Law",
-  "tags": [
-   "nj:Pollution",
-   "nj:Pollution"
   ],
   "state": "NJ"
  },
@@ -454,6 +454,19 @@
   "state": "NJ"
  },
  {
+  "id": "dfee57810b1bffe4",
+  "date": "2026-05-03",
+  "title": "Dangerous warehouse fire consumes entire block in Belleville, New Jersey; families evacuated",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDg1R1Zaak9zZE0yVHhRbzV5V0Zia1lxV1drZmdDRkxkT1V0MzJLZDVCLU1RSXFTTlpLbjBqbnpzNnJ0TWItYVRWVTBDYUNtMzBkZ1RGYzRzR01sZndBN0Y3TkNjWkRCbDRTTk53T0tUcUxqd0hLZzMxOEVFSHNnM1NFNG5RU041anRrVDlCakRTRHNKc3hYX1VNSkp5YWfSAaQBQVVfeXFMT3E1UVluazlwUHh3TXo1N2U5NHVTek01eGN6OWZlRVlpRUNjYzUtMDIyeWQyRUVFSTN3UVpNYUV1dFpxMHdTUGxDNEx2OWU2NGYxa09oMUJScGpCNDV3TnZBNXNEOTVETElNT0NuQXBET29LVkhTbVI1TllLcVBFOFVERTRKTHBtSmZPR0FxVDNZOEd0cm53YXU2ekRwZUdHMzhSVmw?oc=5",
+  "kind": null,
+  "source": "ABC7 New York",
+  "tags": [
+   "nj:warehouse",
+   "nj:warehouse"
+  ],
+  "state": "NJ"
+ },
+ {
   "id": "b7bdfd385385abe0",
   "date": "2026-04-30",
   "title": "News | Update on Keyport Sanitary Landfill at Aeromarine Industrial Park",
@@ -613,18 +626,6 @@
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHZ1ellKZEM3VXBWTmFyLUtiUXhMTnJqc0ZMaDhEdWdyNnBRUER1QzVyYUNuVml4SU5NMWh0SnM4emFGV0FUWmpqb2VVVVFnajNydGY5Z0xUZ29FVGoyQU5VSElWYnVNa0FjZExSb1lNek5IVDdJaFBhdTJQWGo5anVlYlJWSDdFcFpORmRXZGc2ZUp6VFZuSU9LWkVZNVVRTmxCSnhHb18wU0ZCQ1ltLWlxVDA?oc=5",
   "kind": null,
   "source": "PBS",
-  "tags": [
-   "environmental justice"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "616e5ba282dcfab3",
-  "date": "2026-01-05",
-  "title": "Victory: NJ Appellate Court Affirms Legality of Environmental Justice Law",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkNsajlMOTFwbDBuLTBPMWFtbGkzck9IdzRsS3YyMWQ4dzhfUWZUYmtmakFyRFQtclhCeTRlejY5RTFVUnRPa2tUbncxU19WNzFpRTJOVVhSajIteUd2T05nYl95MW5YcjdsWVBlNFh3V1hjeUxjc3pLR2FNZmd3ZmNIUHY5QXVIbG1PSEw4OW54M2RUQ0lDcG9Mc0xrTWVrUG05WFRNX1E4a0F2?oc=5",
-  "kind": null,
-  "source": "Earthjustice",
   "tags": [
    "environmental justice"
   ],
