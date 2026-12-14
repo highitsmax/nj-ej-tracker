@@ -1,10 +1,36 @@
 [
  {
+  "id": "53ee8a0f71bbf750",
+  "date": "2026-12-14",
+  "title": "Marketing Communications Manager (Philadelphia, PA, USA)",
+  "url": "https://www.linkedin.com/jobs/view/4502216039",
+  "source": "Public Health Management Corporation",
+  "deadline": null,
+  "tags": [
+   "jobspy"
+  ],
+  "state": "US",
+  "kind": "job"
+ },
+ {
   "id": "b0daa74dc091d874",
   "date": "2026-12-11",
   "title": "Power Your Community, North Central Campaigner (Baltimore City County, MD, USA)",
   "url": "https://www.linkedin.com/jobs/view/4500122868",
   "source": "Natural Resources Defense Council (NRDC)",
+  "deadline": null,
+  "tags": [
+   "jobspy"
+  ],
+  "state": "US",
+  "kind": "job"
+ },
+ {
+  "id": "e1118e2af1ef7793",
+  "date": "2026-12-10",
+  "title": "Director of Petrochemicals Advocacy (Washington, DC, USA)",
+  "url": "https://www.indeed.com/viewjob?jk=aec48e1e3aa4f7f9",
+  "source": "Earthjustice",
   "deadline": null,
   "tags": [
    "jobspy"
@@ -39,76 +65,11 @@
   "kind": "job"
  },
  {
-  "id": "fa72636182ed2db1",
-  "date": "2026-12-10",
-  "title": "State Advocacy Manager (Harrisburg, PA, USA)",
-  "url": "https://www.indeed.com/viewjob?jk=52ad7fad0ebcdc05",
-  "source": "Conservation Voters of Pennsylvania",
-  "deadline": null,
-  "tags": [
-   "jobspy"
-  ],
-  "state": "US",
-  "kind": "job"
- },
- {
-  "id": "d981f3aceb19ef12",
-  "date": "2026-12-10",
-  "title": "Digital Communications Manager (Pennsylvania, USA)",
-  "url": "https://www.linkedin.com/jobs/view/4499761282",
-  "source": "Conservation Voters of Pennsylvania",
-  "deadline": null,
-  "tags": [
-   "jobspy"
-  ],
-  "state": "US",
-  "kind": "job"
- },
- {
-  "id": "082499c1a138a8eb",
-  "date": "2026-12-09",
-  "title": "Director of Petrochemicals Advocacy (Washington, DC, USA)",
-  "url": "https://www.linkedin.com/jobs/view/4499621112",
-  "source": "Earthjustice",
-  "deadline": null,
-  "tags": [
-   "jobspy"
-  ],
-  "state": "US",
-  "kind": "job"
- },
- {
-  "id": "f62e7dc8affd008d",
-  "date": "2026-12-07",
-  "title": "Environmental Organizer (Baltimore, MD, USA)",
-  "url": "https://www.linkedin.com/jobs/view/4496478291",
-  "source": "Green Corps",
-  "deadline": null,
-  "tags": [
-   "jobspy"
-  ],
-  "state": "US",
-  "kind": "job"
- },
- {
   "id": "384cc74f6eb0b19c",
   "date": "2026-10-01",
   "title": "Northeast/Mid-Atlantic Regional Digital Campaigner (Remote (United States))",
   "url": "https://job-boards.greenhouse.io/evergreenaction/jobs/5441355008",
   "source": "Evergreen Action",
-  "deadline": null,
-  "tags": [
-   "org"
-  ],
-  "state": "US",
-  "kind": "job"
- },
- {
-  "id": "8e02f885d601e550",
-  "date": "1795554874",
-  "title": "Director of Donor Engagement and Communications (Remote)",
-  "url": "https://jobs.lever.co/sierraclub/1ac1e3d6-ef0b-4618-b169-87dd7f0a6a89",
-  "source": "Sierra Club",
   "deadline": null,
   "tags": [
    "org"
