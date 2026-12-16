@@ -285,19 +285,6 @@
   "state": "NJ"
  },
  {
-  "id": "a638b370872a14b2",
-  "date": "2026-08-12",
-  "title": "New Jersey to test soil beyond landfill in ‘cancer cluster’ town",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUlFXY1ppZEpDYl9HcExXU29GQUhpYW5zYXpIOUlDdjJGcF9EOXI5YVNfWU1sX1RyejA0MnIyQzlzdVU5Y2lCMkdGYWlLdzZ0UkZrZ2JhMWFkRTE3U2tJbVJpSUlaRE5VZ2ZvLTJ6cnNuOHhRUEpkMEdfSnFqTUU2VF9MZUtURW54bkw2c2Rla1djYVpCb0pOSkhCOTdYUVlXUWFV0gGoAUFVX3lxTFA3MWRaWWdkckxtMlVTbXZtUzFNb3lGS21FWGg5QUpRUWFtQjdtMG9JdTFvN3k0dHhhNHB1dTljNURRZ3pacGk5cldyOTFva01KRmxWelFnT3pCNEg4eUZRRS1vdUhWSU5YSHd3a25faEhtQ2NMNy14NnY0TmFRazU1NG8zQzFKUnpmOWlYR2tVS2hKTWl1bGR1ZmlmVWJlTDNUaG9VajBSag?oc=5",
-  "kind": null,
-  "source": "NewsNation",
-  "tags": [
-   "nj:landfill",
-   "nj:landfill"
-  ],
-  "state": "NJ"
- },
- {
   "id": "e2c01dad91238ef0",
   "date": "2026-08-06",
   "title": "Is NJDEP fulfilling its mandate to protect New Jersey? No. | Opinion",
@@ -523,6 +510,19 @@
    "nj:Landfill"
   ],
   "state": "NJ"
+ },
+ {
+  "id": "40746945a9e5d658",
+  "date": "2026-04-29",
+  "title": "Environmental Justice | Camden Waterfront South Air Toxics Pilot Project",
+  "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBtc0JWdEZQRUNXa0I1ZExXYkdKaWgzZGF3NUxvemRFWEljWVJ0a1gxd29DZFlyMGdhdjZtc2xCWmE3aEk?oc=5",
+  "kind": null,
+  "source": "New Jersey Department of Environmental Protection (.gov)",
+  "tags": [
+   "environmental justice"
+  ],
+  "state": "NJ",
+  "town": "Camden"
  },
  {
   "id": "44354e4ddfa8e4a5",
