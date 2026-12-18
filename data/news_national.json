@@ -1,5 +1,31 @@
 [
  {
+  "id": "825190a88aadc8e9",
+  "date": "2026-12-18",
+  "title": "Gas plants planned for US data centers could rival Canada’s emissions",
+  "url": "https://grist.org/business/gas-plants-planned-for-us-data-centers-could-rival-canadas-emissions/",
+  "kind": null,
+  "source": "Grist",
+  "tags": [
+   "nj-local:emissions"
+  ],
+  "state": "US",
+  "pitch": true
+ },
+ {
+  "id": "871344fc6bb5c232",
+  "date": "2026-12-18",
+  "title": "Alabama Regulators Wrote New Data Center Rules. Average Alabamians Had Little Say.",
+  "url": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/",
+  "kind": null,
+  "source": "Inside Climate News",
+  "tags": [
+   "nj-local:pollution"
+  ],
+  "state": "US",
+  "pitch": true
+ },
+ {
   "id": "fd4502cc9d68161c",
   "date": "2026-12-17",
   "title": "The deadly pollution behind America’s data center boom, in 4 charts",
@@ -61,20 +87,6 @@
   "source": "Civil Eats",
   "tags": [
    "nj-local:Pollution"
-  ],
-  "state": "US",
-  "pitch": true
- },
- {
-  "id": "e156c3fbb7285272",
-  "date": "2026-12-03",
-  "title": "Heavy metal pollution persists in western Colorado’s high country",
-  "url": "https://www.hcn.org/articles/heavy-metal-pollution-persists-in-western-colorados-high-country/",
-  "kind": null,
-  "source": "High Country News",
-  "tags": [
-   "nj-local:pollution",
-   "nj-local:pollution"
   ],
   "state": "US",
   "pitch": true
