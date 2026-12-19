@@ -425,6 +425,19 @@
   "state": "NJ"
  },
  {
+  "id": "79486616d168cc6f",
+  "date": "2026-07-09",
+  "title": "New Jersey Floodwaters Have Receded, but Sewage, Chemical Runoff, and Mold Create New Health Dangers",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYm9URko5Rjh1eVcySS1mZ3Q2bWEzYkhMQUo4d0ZjVXpRNjhuREtvQXlxSWdyQzVPWDg5Q085Nk9CYjBpTDZ3dHZPUnRUbFpjRXFVSUx5XzhFNmZkNE9tSjN3WDV4a3M3VlJxUU9aMEZrWVU5WERFZEwyMkJfaDRqWU5pWHdRWFlRY1g1SXB3?oc=5",
+  "kind": null,
+  "source": "Medical Daily",
+  "tags": [
+   "nj:Sewage",
+   "nj:Sewage"
+  ],
+  "state": "NJ"
+ },
+ {
   "id": "6ad1831c344fb4ec",
   "date": "2026-06-29",
   "title": "ICC Sends Letter to the Federal Government on the Cleanup of the Passaic River",
@@ -433,6 +446,20 @@
   "source": "Ironbound Community Corporation",
   "tags": [
    "allied"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "dc536688a2435d97",
+  "date": "2026-06-19",
+  "title": "Keyport, New Jersey residents worry toxic landfill is causing cancer",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeW81SHdqejBRanJtbGN6Z19iSG5YbkhhV1ZfbXd3UzhjQ0lKNnFabUVjbUhFNHB5ZkFJZDE2dHlRWXNKb3FiNmc5c3dyV2hmalhTMmNNWWd6ZEtBUm5HaFd2ZXdJTGlvOTV2VnFiNDB2bXo3Y0hRc0VDWXNxOFRpa3hUc2MzdGFDYU1NZFF0bXd5ZFJjR2hvM3VvbXRUeUJOOGswX2Y0Yk_SAa4BQVVfeXFMTlFIaTNNRnJVdW5FUUp3N0RsNVB1d0R0NVJNWjdkN1NfX00tbWNGWGE5OXpNS1JQS0hlU3A1NGZpSnNmaW5UOUZ3Nks1bGdlc3o1NWp4ckl5UnlfUmZubkdTdEJXM2lkYXVWa25JRkN6elZFV0RBTFVKQUZaazdocFA2d2F0N1lNaFM4ejFqY0M3M1RsQWNZdmhZZk1PWU1IaDBDNEpxY2tsMjNCaHB3?oc=5",
+  "kind": null,
+  "source": "NewsNation",
+  "tags": [
+   "nj:toxic",
+   "nj:landfill",
+   "nj:toxic"
   ],
   "state": "NJ"
  },
@@ -599,29 +626,5 @@
   ],
   "state": "NJ",
   "town": "Camden"
- },
- {
-  "id": "44354e4ddfa8e4a5",
-  "date": "2026-04-16",
-  "title": "Plastics Impact on the Body – Infographic",
-  "url": "https://njeja.org/plastics-impact-on-the-body-infographic/",
-  "kind": null,
-  "source": "NJEJA",
-  "tags": [
-   "allied"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "09c94e5971497284",
-  "date": "2026-04-16",
-  "title": "Lifecycle of Plastics – Infographic",
-  "url": "https://njeja.org/lifecycle-of-plastics-infographic/",
-  "kind": null,
-  "source": "NJEJA",
-  "tags": [
-   "allied"
-  ],
-  "state": "NJ"
  }
 ]
