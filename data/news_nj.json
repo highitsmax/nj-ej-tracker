@@ -110,6 +110,19 @@
   "state": "NJ"
  },
  {
+  "id": "e917477dfdac58da",
+  "date": "2026-11-05",
+  "title": "WATCH: Inside the investigation into N.J. data center that’s emitting staggering amounts of pollution",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTDAxUEliVHdmMDNuT0RfajJ5UWJGSlpyTGFuMEVQX0o3dEJVZE04YWduekcwVDA1UjhBWkpkRGlxdC1jb2FhcjQ4QTRoNjU2V2p0Rzg0SkxyWUZ0NVZIcE1EWThUQzBDWUpXWkpCZkRacE5VXzFQS1Z1QklZOUVCQU1BbmFJelVIdTJJYlhhVXQ2bmtRSlpRdG1JNEpka2Z5bmNNV2d2UU5haXBSblF2Y3BUTUxLQUlZTUVRZnQ1V1JPSzVqdjJicEZoTHEyRDDSAeMBQVVfeXFMTXphWExjSlFHV1pmdmY4YVQ5bGJwOV9iTHctQU5GaWdMVFFKSlgtelNJRE42N2hZUjk4YlB1VzctYTRFS1l1OUUtT2Q2R2xuVm1TM25sNHlHZGRxM2pxWk41bzQ3RWlpakxjUVA5eVVucXkxQ0lyanktdzhUaFRXSWpMaHhPbldkTEM1dkxwZkNlQ1JkemVVX054MjFYMU9ISHkxcVNzd3lmMm5INEI5a01lT2NITUZaNHh2OFQwUWZ6MFpzR1dFLVZPNmQ4dWtvbndiN1BCM3diRHRhb2pzbHprdVE?oc=5",
+  "kind": null,
+  "source": "NJ.com",
+  "tags": [
+   "nj:pollution",
+   "nj:pollution"
+  ],
+  "state": "NJ"
+ },
+ {
   "id": "34f3c3f2fc1ce706",
   "date": "2026-10-16",
   "title": "This huge N.J. data center wants to run 12 diesel generators — and residents are pushing back",
@@ -609,19 +622,6 @@
   "source": "NJEJA",
   "tags": [
    "allied"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "47720893a83bf72c",
-  "date": "2026-04-14",
-  "title": "Rebuild by Design Projects and Stormwater Infrastructure Toolkit",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TaTRFZmhiRmo2MTVlT2IxZ3RoNDB6WEdZbWpseVBxTWFlLTlmdVQ5TUdKamJ1NS10RTh1MFVLbm1JYTRZdGI3TUxhMA?oc=5",
-  "kind": null,
-  "source": "New Jersey Department of Environmental Protection (.gov)",
-  "tags": [
-   "nj:Stormwater",
-   "nj:Stormwater"
   ],
   "state": "NJ"
  }
