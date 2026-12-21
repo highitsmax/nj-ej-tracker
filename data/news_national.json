@@ -1,5 +1,18 @@
 [
  {
+  "id": "4fd857a34b42914d",
+  "date": "2026-12-21",
+  "title": "The EPA is shutting down a key tool to fight climate change and pollution",
+  "url": "https://grist.org/accountability/the-epa-is-shutting-down-a-key-tool-to-fight-climate-change-and-pollution/",
+  "kind": null,
+  "source": "Grist",
+  "tags": [
+   "nj-local:pollution"
+  ],
+  "state": "US",
+  "pitch": true
+ },
+ {
   "id": "3e66d6eb139f4f81",
   "date": "2026-12-20",
   "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
@@ -63,19 +76,6 @@
   "tags": [
    "nj-local:emissions",
    "nj-local:Emissions"
-  ],
-  "state": "US",
-  "pitch": true
- },
- {
-  "id": "eecd1974371b798a",
-  "date": "2026-12-11",
-  "title": "The 4 big questions that will determine BAAJA’s climate impact",
-  "url": "https://grist.org/energy/permitting-reform-trump-baaja-wind-solar-transmission-climate/",
-  "kind": null,
-  "source": "Grist",
-  "tags": [
-   "nj-local:emissions"
   ],
   "state": "US",
   "pitch": true
