@@ -338,19 +338,6 @@
   "state": "NJ"
  },
  {
-  "id": "f974b130d4a1dd8a",
-  "date": "2026-08-26",
-  "title": "Former NJDEP Chief LaTourette Now Works With EMR on its Environmental Issues",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWpzWk90d1NXamFmSGozd0lKMGRjUXBVdkFISy1OQUJBT1JVUUYzMF8tZlhubklVeVp0N0luazF2Uk85amFROFppYW9QZXVpbmtsTmVpOVItVlROMFMxWnYyN3FvMndWSDNkLW1SX2xBRUo3dTNmNVNuSGZ6b1d6aHJSZVQxc3AtZWN5NGtYd1RjR25qbjhia2JuUHVnMnJ0bTlWRkpLWFNjMFhFX1FrSnRWQlg0cG45RHBEYXNvdmZfQk5HekJ0ajdIMkdvU1hSOG9z?oc=5",
-  "kind": null,
-  "source": "TAPinto",
-  "tags": [
-   "nj:NJDEP",
-   "nj:NJDEP"
-  ],
-  "state": "NJ"
- },
- {
   "id": "764c02a76dc2e357",
   "date": "2026-08-19",
   "title": "NJEJA Comments on BPU Virtual Power Plant Energy Program Design",
@@ -619,6 +606,18 @@
   "date": "2026-04-16",
   "title": "Plastics Impact on the Body – Infographic",
   "url": "https://njeja.org/plastics-impact-on-the-body-infographic/",
+  "kind": null,
+  "source": "NJEJA",
+  "tags": [
+   "allied"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "09c94e5971497284",
+  "date": "2026-04-16",
+  "title": "Lifecycle of Plastics – Infographic",
+  "url": "https://njeja.org/lifecycle-of-plastics-infographic/",
   "kind": null,
   "source": "NJEJA",
   "tags": [
