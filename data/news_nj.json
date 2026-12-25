@@ -1,17 +1,5 @@
 [
  {
-  "id": "e460a945377d905f",
-  "date": "2026-12-22",
-  "title": "Environmental Justice Comes Early To New Jersey",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUXhpWUpMd0VzclZJYVA4dmotcWFKbXdnemdvUkhjQ0k5ZHRpSG5naWpjQUpqX0UzUEJIcDVKQWpMdjVNalFzd1RBZXdOU2xRX3FXZ0ZHYXpQLVZFcW52eFJWeFRZYUh6M1FYRjlxWFFIYl9xNUVHc1NsVXRMOVdpUmFtV0ZsZHhKTFRDV1BiSkloUTd5QTV2OUZncEFGdEY3YWg5VjNZa0diTDBxYUlVVA?oc=5",
-  "kind": null,
-  "source": "Legal 500",
-  "tags": [
-   "environmental justice"
-  ],
-  "state": "NJ"
- },
- {
   "id": "46a62ca4d6f075a1",
   "date": "2026-12-18",
   "title": "Community Toolkit: Understanding Mandatory Emissions Reductions",
@@ -20,6 +8,18 @@
   "source": "NJEJA",
   "tags": [
    "allied"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "357baea0420ca47a",
+  "date": "2026-12-18",
+  "title": "NJ Enacts Broad Sweeping Environmental Justice Bill – S232 – ESG Focused",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWVVpQXpjUWxVaks1eFg5X3dnYWFPX3pEWnhDVXJ5VndkcWtxQWlnN0FxNDhjNTVoWlltcXViVm9fM0VrdHYwVVdjZUI0QzRwZDJGUTBLQWRpbmpIRm45Q09UMmJPeXVkVlc3TWx6OUgySWZwMHBfbWRtUE9hX3M2Q2dueXNpWnlTc0hYZUUybmdmbmJRQUYwTEo1ZjlwVGUxei0zbURpd3dIWkdhejVmVi1RZlpUVVgxQTBxTko1cUt1cUl6dS0ycl9Oei1DclltSURNWFFJMzVhWmlXTlRja0ZwcFNiNFk?oc=5",
+  "kind": null,
+  "source": "Legal 500",
+  "tags": [
+   "environmental justice"
   ],
   "state": "NJ"
  },
@@ -86,18 +86,6 @@
   "state": "NJ"
  },
  {
-  "id": "54c293d0655a0581",
-  "date": "2026-11-18",
-  "title": "BAAJA is the first Step Toward Environmental Justice",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONS1PZE1GYnV6MWlBY3dlZHZXcENodk9POGZSUVBJRFJUXzZJNC1PV0I1ZnJsSVU3VWtrem5nX3RMVHV2ZDVZQ25Tb1BXMUZZbGwxNndXVURnQ1oyenN1djZmcWt0b2EtdnB0TTFsWTI4T2R2NndncWE1UGY0ZWFBU0VoYy02QQ?oc=5",
-  "kind": null,
-  "source": "Insider NJ",
-  "tags": [
-   "environmental justice"
-  ],
-  "state": "NJ"
- },
- {
   "id": "ea9617bb00c31d03",
   "date": "2026-11-13",
   "title": "New Polling: 67% of New Jersey Residents Support a Two-Year Data Center Moratorium",
@@ -136,19 +124,6 @@
   "state": "NJ"
  },
  {
-  "id": "34f3c3f2fc1ce706",
-  "date": "2026-10-16",
-  "title": "This huge N.J. data center wants to run 12 diesel generators — and residents are pushing back",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbzFUUWlKZDVHRlBOZ3Bzd01sbVBKNE1GTmFpS2NJc2hNYlNFS1NJYWNtRW9yWjd2TXloQTdXU0NqTndzLU9BWmVLT3ZCYVhrYVZ5UkhocDdsUTZqbVgtb1Bvci1obUZLUmNtaWNuN0JtblJ2aWQwSFVKWm9FUDdGQzVqMVhqNHQzYUMtLWMzbndfQ1pWTnJhRm81T2VmNVFtUHZXNlV3ZEpCT3ZvZmU1aEVNSmZjUnktVEpPU2cxTElXWEdSSDRvMUF3?oc=5",
-  "kind": null,
-  "source": "NJ.com",
-  "tags": [
-   "nj:diesel",
-   "nj:diesel"
-  ],
-  "state": "NJ"
- },
- {
   "id": "5c63c20b2d5bb110",
   "date": "2026-10-14",
   "title": "Crossing Ironbound Borders: A Journey of Environmental Justice",
@@ -158,7 +133,8 @@
   "tags": [
    "environmental justice"
   ],
-  "state": "NJ"
+  "state": "NJ",
+  "town": "Newark/Ironbound"
  },
  {
   "id": "b44d820191ecbf6a",
@@ -375,6 +351,19 @@
   "state": "NJ"
  },
  {
+  "id": "9a10529f44c9daa7",
+  "date": "2026-08-10",
+  "title": "New Jersey residents launch 'vote no' petition to stop warehouse plan near homes",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaExXb3ZqZ0xFcFJlQ0ZvX1ZKLWlMVVE0WEZmazVLSm9JQ044Yzc2OUtUMUxRNDRfMHlHSjVqSURJTmJyUHBoSF9DSllkYTZJNnVYZXljcDMyQ1N2SElvRk5FVzdrcFRrb1h5SkxxUFFtZ3BTSTlDeEh2QzhpZGMyNFFMUmVBdw?oc=5",
+  "kind": null,
+  "source": "The Cool Down",
+  "tags": [
+   "nj:warehouse",
+   "nj:warehouse"
+  ],
+  "state": "NJ"
+ },
+ {
   "id": "e2c01dad91238ef0",
   "date": "2026-08-06",
   "title": "Is NJDEP fulfilling its mandate to protect New Jersey? No. | Opinion",
@@ -423,18 +412,6 @@
   "tags": [
    "nj:air quality",
    "nj:air quality"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "77c24fb22f97143a",
-  "date": "2026-07-15",
-  "title": "New Jersey Supreme Court Takes on Environmental Justice Dispute",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaTdmY19aaWx6eG5aT0lydnNaODA2dlNKa1ZNbmdXaFJ4SzlmZk5qWXJvX2poTy15cXRxUG14N0xsS1FlNDR0UWhmQU9ycU9VUVFhamE1RU5fQlBmZjNZUEVBeERPTHZIQ2xhWV9VZ21oOURYa1lrRFczMkE0bWs0NlliREE2TTF5SWdTbTVNWVZONnVFNmp2UEF0UDdCQlphc2tKRGVjSEhQSkZIMHplLVNjUkdidUk?oc=5",
-  "kind": null,
-  "source": "Bloomberg Law News",
-  "tags": [
-   "environmental justice"
   ],
   "state": "NJ"
  },
@@ -551,18 +528,6 @@
   "state": "NJ"
  },
  {
-  "id": "645882bbfe1f18b5",
-  "date": "2026-05-05",
-  "title": "NJIT Historian Neil Maher Named 2026 Andrew Carnegie Fellow for Newark Environmental Justice Research",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSkstaERYMDBUSzBVdy1BS3puTFVTVXVZQWh0bHlUM1JmbkY3OERrbHhUUFZHYkxFWVZQSEdFeEtkTk1ac0x6YkVONmNPUWhTcWwzbWN0R0NzR3NIcTU5UmFhR215dXd0d3VJMDVBVTNub19NT29uNnlMQzdDLUZKOFhPa1pYX1BSZWFsRnBwbzc2Y0c5WUREMU16amNHckpIX0dES0N6U015RGxXdlFuVWY5eV9UcnBLRmd3?oc=5",
-  "kind": null,
-  "source": "NJIT News",
-  "tags": [
-   "environmental justice"
-  ],
-  "state": "NJ"
- },
- {
   "id": "dfee57810b1bffe4",
   "date": "2026-05-03",
   "title": "Dangerous warehouse fire consumes entire block in Belleville, New Jersey; families evacuated",
@@ -622,6 +587,44 @@
   "source": "NJEJA",
   "tags": [
    "allied"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "c11696828cbb9e92",
+  "date": "2026-04-09",
+  "title": "Bill targeting scrapyard pollution stalls in New Jersey Legislature",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmJMQmZ1YXhRZkZzdkhfUENiR3hwb0tYbHV4c0RHbDA5WUh3RXdmSTNfRENDZTJVTHhiRC11Y1BCbXJQM0JPdTl2RTU0Q0pDS0ppV0w3M3hPRWYteGRpUG1CcDhRbWJnd2FISGFWWGxuZ1d1RGFjZEdvd2xQX2tZZ3RJOEI1b25GVEFCS3BXSkRCckI1YjkzT09wNWdCWXVqNkYyVnpQeEtRY1RI?oc=5",
+  "kind": null,
+  "source": "The Jersey Vindicator",
+  "tags": [
+   "nj:pollution",
+   "nj:pollution"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "b3f0c932771cd9f7",
+  "date": "2026-03-23",
+  "title": "Stop the Soot | Model Year 2027 and Later Heavy-Duty New Engine and Vehicle Standards and Requirements, and Diesel Vehicle Inspection Tests and Procedures",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZEd2dl9Pa1lNTkdZQVZqNGpoNXB0Ti0xbUxHWk5EOXl1QU5NY2RtZ29YekxCa3BQeWotZE9OWnVWb25SLW1sbXpGLU4tb2xibTUyZnhZd0hCSWxmNVpidzBnVVFVaWg0MDRiWWRKQ0ZFdDBabDNoQ25CajdyVnlMV21wM3RKMEJNTG9McXFiaTVhcGJDN2d5UllGRnVfUlduX2h3N19rX0JsbVVqd0dmQzZ6TUt2d3RiamJMUHQ3blgzVDBwVlFoM1pPSHBTVmxDQU1YZndGX2NvVFowVWU5dnRybXFnWHRMQ21hSUlyeGJnNmRtazNrSzBNRG9sQQ?oc=5",
+  "kind": null,
+  "source": "New Jersey Department of Environmental Protection (.gov)",
+  "tags": [
+   "nj:Diesel",
+   "nj:Diesel"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "7ca4e16a082f1e45",
+  "date": "2026-03-18",
+  "title": "The Fight Over New Jersey’s Tough Environmental Justice Law Is Now in the Courts",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUhuai1jemlzM3o3Umd5ME1mOTNROFplQkR3UUozVFNBeVVSTm95RnF4VHMzLTFwVTk0end3T0YxRi1GNktKYVNyNm9wWjNYLUVkMXhNd2xwVm9mUXhYeE5vRDhTY0pseV9VWDg4V0xyYkt2YnNJVXZKcVY3VTNYSzBQM0hndkFxRkRPOGQ3Q0lnbnl0NHJPWnVHWHRuam8?oc=5",
+  "kind": null,
+  "source": "Inside Climate News",
+  "tags": [
+   "environmental justice"
   ],
   "state": "NJ"
  }
