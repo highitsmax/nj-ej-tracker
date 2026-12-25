@@ -123,6 +123,19 @@
   "state": "NJ"
  },
  {
+  "id": "d2e320dcc193f733",
+  "date": "2026-10-16",
+  "title": "South Brunswick data center: diesel generator permit faces opposition",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbzFUUWlKZDVHRlBOZ3Bzd01sbVBKNE1GTmFpS2NJc2hNYlNFS1NJYWNtRW9yWjd2TXloQTdXU0NqTndzLU9BWmVLT3ZCYVhrYVZ5UkhocDdsUTZqbVgtb1Bvci1obUZLUmNtaWNuN0JtblJ2aWQwSFVKWm9FUDdGQzVqMVhqNHQzYUMtLWMzbndfQ1pWTnJhRm81T2VmNVFtUHZXNlV3ZEpCT3ZvZmU1aEVNSmZjUnktVEpPU2cxTElXWEdSSDRvMUF3?oc=5",
+  "kind": null,
+  "source": "NJ.com",
+  "tags": [
+   "nj:diesel",
+   "nj:diesel"
+  ],
+  "state": "NJ"
+ },
+ {
   "id": "34f3c3f2fc1ce706",
   "date": "2026-10-16",
   "title": "This huge N.J. data center wants to run 12 diesel generators — and residents are pushing back",
@@ -609,19 +622,6 @@
   "source": "NJEJA",
   "tags": [
    "allied"
-  ],
-  "state": "NJ"
- },
- {
-  "id": "47720893a83bf72c",
-  "date": "2026-04-14",
-  "title": "Rebuild by Design Projects and Stormwater Infrastructure Toolkit",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TaTRFZmhiRmo2MTVlT2IxZ3RoNDB6WEdZbWpseVBxTWFlLTlmdVQ5TUdKamJ1NS10RTh1MFVLbm1JYTRZdGI3TUxhMA?oc=5",
-  "kind": null,
-  "source": "New Jersey Department of Environmental Protection (.gov)",
-  "tags": [
-   "nj:Stormwater",
-   "nj:Stormwater"
   ],
   "state": "NJ"
  }
