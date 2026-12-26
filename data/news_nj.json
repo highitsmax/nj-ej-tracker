@@ -272,19 +272,6 @@
   "state": "NJ"
  },
  {
-  "id": "ccf06ce2d9dac975",
-  "date": "2026-09-11",
-  "title": "SDC & NJDEP’s Illusory “Minor Source” Classification — Please Submit Comments & Register to Speak",
-  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWU1Nay1IZDNVMURzVGtUMGgxYXZab3RtTUdFczZCZ0FQVHRTM2d4UDUtYlpaYUw3YnFSb2cyQk9wQmhhcmhoWVBIWVhrejYzS3g5Y1p5TE5OVUFCdEkxNnJQNERuaDJ2Mm52bk9qb0hqbWszS3JHdDI4UU9ZdjZyT2ZRQTJpa0hGbk9CNEhmRFF5c1hoSnZBXzdkSXJmbF9sRXJXOVprY19HbHN3ZUpiRTNpazBzQ25TTkkzRHJsSEhpSWxkZktTa1ktQ0JJSVFLajJhT1ZZMVZBeE5qcTAxajllNzZodnYwZUotMTlGbmY?oc=5",
-  "kind": null,
-  "source": "TAPinto",
-  "tags": [
-   "nj:NJDEP",
-   "nj:NJDEP"
-  ],
-  "state": "NJ"
- },
- {
   "id": "0ed1dcc93dc5979e",
   "date": "2026-09-06",
   "title": "More than 1,100 sign petition opposing warehouse in residential neighborhood of N.J. town",
@@ -625,5 +612,17 @@
   ],
   "state": "NJ",
   "town": "Camden"
+ },
+ {
+  "id": "44354e4ddfa8e4a5",
+  "date": "2026-04-16",
+  "title": "Plastics Impact on the Body – Infographic",
+  "url": "https://njeja.org/plastics-impact-on-the-body-infographic/",
+  "kind": null,
+  "source": "NJEJA",
+  "tags": [
+   "allied"
+  ],
+  "state": "NJ"
  }
 ]
