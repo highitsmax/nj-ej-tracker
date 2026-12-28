@@ -246,19 +246,6 @@
   "state": "NJ"
  },
  {
-  "id": "5fc1b0ad9716cefb",
-  "date": "2026-09-18",
-  "title": "Sentinel Data Center on Rt1 - NJDEP Air Permit does not reflect full Potential to Emit (PTE)",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQM2xTUGJMNEZuQkFZZTZxQV9JTlhLQUFwSmk3OGN5NC1QeFFzWjEtVjEyYURRNGM2dWRYZVBhV2lQTTVEalV1ZkRxZnFXNFdPVFFFQkZla2gtWFpLUDhhOTlCTkhKYmpBVE1RbS1FN1JoMkt3N3lXNFdLTEJVcmg5LWM3WjdGeUtFY2REcVd2SkJYWXpTYzdNd0F3ZV9YMmNmT3dxU1VrQkticUt1MWpYVTBVdUdkN19qU1d3VmI5U0NiY2ZXWGZYeEVqYmpmN1Z6Y0daTzNDVWI2S25GZlhQQ0t1UXQ4aFhfMi1uZGN6QQ?oc=5",
-  "kind": null,
-  "source": "TAPinto",
-  "tags": [
-   "nj:NJDEP",
-   "nj:NJDEP"
-  ],
-  "state": "NJ"
- },
- {
   "id": "0ed1dcc93dc5979e",
   "date": "2026-09-06",
   "title": "More than 1,100 sign petition opposing warehouse in residential neighborhood of N.J. town",
@@ -621,6 +608,19 @@
   "tags": [
    "nj:Stormwater",
    "nj:Stormwater"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "c11696828cbb9e92",
+  "date": "2026-04-09",
+  "title": "Bill targeting scrapyard pollution stalls in New Jersey Legislature",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmJMQmZ1YXhRZkZzdkhfUENiR3hwb0tYbHV4c0RHbDA5WUh3RXdmSTNfRENDZTJVTHhiRC11Y1BCbXJQM0JPdTl2RTU0Q0pDS0ppV0w3M3hPRWYteGRpUG1CcDhRbWJnd2FISGFWWGxuZ1d1RGFjZEdvd2xQX2tZZ3RJOEI1b25GVEFCS3BXSkRCckI1YjkzT09wNWdCWXVqNkYyVnpQeEtRY1RI?oc=5",
+  "kind": null,
+  "source": "The Jersey Vindicator",
+  "tags": [
+   "nj:pollution",
+   "nj:pollution"
   ],
   "state": "NJ"
  }
