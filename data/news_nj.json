@@ -399,19 +399,6 @@
   "state": "NJ"
  },
  {
-  "id": "09db0b8794019cab",
-  "date": "2026-07-15",
-  "title": "NJDEP Seeks South Brunswick Input On Delaware & Raritan Canal's Future",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZjF3OHpCc3BWYzl3YkpJRUFvc084a08yNEhyYVpLeFNjbUliaUM5VG5aVng5X3AtN3dWVGQwMlQzUkI5cFVfS3VxT2t2NjJCeVB4MWpGQzhPVTJOOHBxRjFJRU9LTDYwZWpxdGhnaG0tWmJYbEdtLXB3ZGtRU1BDRG1CMV9wM0NVczc5MkpsN1NYbEdteFAydGdrNnhENzhGWGZvbE13WDRYdGNP?oc=5",
-  "kind": null,
-  "source": "Patch",
-  "tags": [
-   "nj:NJDEP",
-   "nj:NJDEP"
-  ],
-  "state": "NJ"
- },
- {
   "id": "6ad1831c344fb4ec",
   "date": "2026-06-29",
   "title": "ICC Sends Letter to the Federal Government on the Cleanup of the Passaic River",
@@ -621,6 +608,19 @@
   "tags": [
    "nj:pollution",
    "nj:pollution"
+  ],
+  "state": "NJ"
+ },
+ {
+  "id": "b3f0c932771cd9f7",
+  "date": "2026-03-23",
+  "title": "Stop the Soot | Model Year 2027 and Later Heavy-Duty New Engine and Vehicle Standards and Requirements, and Diesel Vehicle Inspection Tests and Procedures",
+  "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZEd2dl9Pa1lNTkdZQVZqNGpoNXB0Ti0xbUxHWk5EOXl1QU5NY2RtZ29YekxCa3BQeWotZE9OWnVWb25SLW1sbXpGLU4tb2xibTUyZnhZd0hCSWxmNVpidzBnVVFVaWg0MDRiWWRKQ0ZFdDBabDNoQ25CajdyVnlMV21wM3RKMEJNTG9McXFiaTVhcGJDN2d5UllGRnVfUlduX2h3N19rX0JsbVVqd0dmQzZ6TUt2d3RiamJMUHQ3blgzVDBwVlFoM1pPSHBTVmxDQU1YZndGX2NvVFowVWU5dnRybXFnWHRMQ21hSUlyeGJnNmRtazNrSzBNRG9sQQ?oc=5",
+  "kind": null,
+  "source": "New Jersey Department of Environmental Protection (.gov)",
+  "tags": [
+   "nj:Diesel",
+   "nj:Diesel"
   ],
   "state": "NJ"
  }
